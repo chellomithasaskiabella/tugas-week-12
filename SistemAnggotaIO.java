@@ -8,10 +8,10 @@ import java.util.List;
 public class SistemAnggotaIO {
 
     // Membuat method untuk menyimpan data anggota ke file txt.
-    public static simpanAnggota (List <anggota> daftarAnggota, String namaFile) {
+    public static void simpanAnggota(List<Anggota> daftar, String namaFile) {
         try (FileWriter writer = new FileWriter(namaFile)) {         // membuat Try-with-resources agar FileWriter otomatis ditutup
             // Menulis data ke file dengan format : nama;, id;, jenis;, alamat;, noHp
-            for (anggota a : daftar) {
+            for (Anggota a : daftar) {
                 writer.write (a.getNama() + ";" + a.getID() + ";" + a.getJenis() + ";" + a.getAlamat() + ";" + a.getNoHp() + "\n" );
             }
             System.out.println("Data Anggota Berhasil Disimpan Ke " + namaFile);         // Menampilkan pesan jika data berhasil disimpan
@@ -21,13 +21,13 @@ public class SistemAnggotaIO {
     }
 
     //Membuat method untuk membaca data dari file
-    public static List<anggota> bacaAnggota (String namaFile) {
-        List<anggota> hasil = new ArrayList <>();       //Membuat list kosong
+    public static List<Anggota> bacaAnggota (String namaFile) {
+        List<Anggota> hasil = new ArrayList <>();       //Membuat list kosong
         //Membuka file untuk membaca
         try (BufferedReader reader = new BufferedReader(new FileReader(namaFile))) {
             String baris;
 
-            while (baris = reader.readLine() !=null) {      // Membaca file selama masih ada isinya.
+            while ((baris = reader.readLine()) !=null) {      // Membaca file selama masih ada isinya.
                 if (baris.isBlank()) continue;      //Digunakan untuk jika ada baris kosong akan dilewati
 
                 String[] bagian = baris.split(";");     //Digunakan untuk memisahkan data berdasarkan ";"
@@ -38,7 +38,7 @@ public class SistemAnggotaIO {
                 String alamat = bagian[3];
                 String noHp = bagian[4];
 
-                hasil.add (new anggota(nama, ID, jenis, alamat, noHp));     // Membuat objek anggota baru
+                hasil.add (new Anggota(nama, ID, jenis, alamat, noHp));     // Membuat objek anggota baru
             }
         
         } catch (IOException e) {

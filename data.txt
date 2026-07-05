@@ -1,0 +1,3 @@
+Rexx;0001;Mahasiswa;Gresik;08123456789
+Indah;3412;Dosen;Malang;08345678901
+Doni;0001;Karyawan;Surabaya;08585872495
