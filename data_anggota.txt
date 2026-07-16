@@ -1,0 +1,3 @@
+Rexx;0001;Mahasiswa;Mahasiswa;Gresik
+Indah;3412;Dosen;Dosen;Malang
+El;3012510007;Mahasiswa;Cerme;083138763545

@@ -29,7 +29,6 @@ public class SistemAnggotaIO {
 
             while ((baris = reader.readLine()) !=null) {      // Membaca file selama masih ada isinya.
                 if (baris.isBlank()) continue;      //Digunakan untuk jika ada baris kosong akan dilewati
-
                 String[] bagian = baris.split(";");     //Digunakan untuk memisahkan data berdasarkan ";"
                 //Menyimpan setiap bagian ke variabel
                 String nama = bagian[0];
@@ -37,7 +36,6 @@ public class SistemAnggotaIO {
                 String jenis = bagian[2];
                 String alamat = bagian[3];
                 String noHp = bagian[4];
-
                 hasil.add (new Anggota(nama, ID, jenis, alamat, noHp));     // Membuat objek anggota baru
             }
         

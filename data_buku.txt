@@ -1,0 +1,3 @@
+B001;Vampir;Horor;10
+L012;Novel;Fiksi;15
+B004;TERE LIYE;Fiksi;16
